@@ -1,0 +1,109 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+}
+
+.title {
+    text-align: center;
+    color: #fff;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 25px 0;
+}
+
+/* Product grid */
+.shop-container {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    grid-gap: 25px;
+}
+
+/* Product card */
+.product-card {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    padding: 20px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    background: rgba(255,255,255,0.25);
+}
+
+/* Product image */
+.product-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+/* Product text */
+.product-name {
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.product-category {
+    color: #ddd;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.product-price {
+    color: #ffe9b0;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 6px 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    color: white;
+    background: #1d7dff;
+    box-shadow: 0 3px 10px rgba(29, 125, 255, 0.3);
+    transition: 0.25s;
+}
+
+.btn:hover {
+    background: rgba(255,255,255,0.15);
+    box-shadow: 0 4px 14px rgba(0, 90, 224, 0.4);
+}
+
+/* Buy Now button special style */
+.product-card .btn:first-of-type {
+    background: rgba(255,255,255,0.15);
+    box-shadow: 0 3px 10px rgba(255, 127, 0, 0.3);
+}
+
+.product-card .btn:first-of-type:hover {
+    background: #e56e00;
+    box-shadow: 0 4px 14px rgba(255, 127, 0, 0.4);
+}
+
+
+/* Responsive */
+@media (max-width: 600px) {
+    .product-img {
+        height: 140px;
+    }
+}
